@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+:root {
+  color-scheme: dark;
+  --background: 18 18 18;
+  --foreground: 244 242 238;
+  --card: 26 26 26;
+  --card-foreground: 244 242 238;
+  --primary: 26 26 26;
+  --primary-foreground: 244 242 238;
+  --secondary: 42 42 42;
+  --secondary-foreground: 244 242 238;
+  --muted: 42 42 42;
+  --muted-foreground: 160 160 160;
+  --accent: 255 77 61;
+  --accent-foreground: 244 242 238;
+  --destructive: 255 77 61;
+  --border: 51 51 51;
+  --input: 42 42 42;
+  --ring: 255 77 61;
+  --radius: 0.125rem;
+  --popover: 26 26 26;
+  --popover-foreground: 244 242 238;
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+}
